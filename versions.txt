@@ -139,3 +139,4 @@
 194;1.0.0;artifact overdrive - minecraft dungeons=1.0.0
 196;v.1.0.2;mcd2 vh launcher v1.0.1=v.1.0.1;mcd2 vh launcher v1.0.2=v.1.0.2
 199;1.0.0;betterstats=1.0.0
+200;1;thirdpersoncamera 0.3.6=1
