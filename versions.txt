@@ -1,4 +1,4 @@
-1;2.1.0;playstation button prompts 2.1.0=2.1.0;nintendo switch button prompts 2.1.0=2.1.0
+1;2.1.1;playstation button prompts 2.1.1=2.1.1;nintendo switch button prompts 2.1.1=2.1.1
 2;2.8;blueprintmodtemplate=2.4;blueprint loader=2.8
 3;1.1;uncapped cutscenes=1.1
 4;1;sharper image and less flicker=1;main version (recommended) v2=2;low-end gpu version (optional file) v2=2;manual install (v1.0)=1
