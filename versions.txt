@@ -137,4 +137,4 @@
 194;1.2.0;artifact overdrive v1.2.0=1.2.0
 196;v.1.0.2;mcd2 vh launcher v1.0.1=v.1.0.1;mcd2 vh launcher v1.0.2=v.1.0.2
 199;1.0.0;betterstats=1.0.0
-200;2;thirdpersoncamera 0.3.6=1;thirdpersoncamera 0.4.1=2
+200;0.4.2;thirdpersoncamera 0.3.6=1;thirdpersoncamera 0.4.1=2;thirdpersoncamera 0.4.2=0.4.2
