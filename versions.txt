@@ -91,7 +91,7 @@
 134;1;healthoverlay=1
 136;1.0.6;bettergear=1.0.6
 137;1;loadoutslots 0.1.7 install=1
-138;0.2.0;betterminimap 0.1.21=0.1.21;betterminimap 0.1.22=0.1.22;betterminimap 0.1.23=0.1.23;betterminimap 0.1.24=0.1.24;betterminimap 0.2.0-alpha=0.2.0-alpha;betterminimap 0.2.0=0.2.0
+138;0.2.1;betterminimap 0.1.21=0.1.21;betterminimap 0.1.22=0.1.22;betterminimap 0.1.23=0.1.23;betterminimap 0.1.24=0.1.24;betterminimap 0.2.0-alpha=0.2.0-alpha;betterminimap 0.2.0=0.2.0;betterminimap 0.2.1=0.2.1
 139;1.4.1;dungeonmetrics 1.4.1=1.4.1
 140;1.1;hover inspector=1.1
 141;1.0.0;dummy dps test=1.0.0
