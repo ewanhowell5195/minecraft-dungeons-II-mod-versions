@@ -137,3 +137,5 @@
 196;v.1.0.2;mcd2 vh launcher v1.0.1=v.1.0.1;mcd2 vh launcher v1.0.2=v.1.0.2
 199;1.0.0;betterstats=1.0.0
 200;0.4.2;thirdpersoncamera 0.3.6=1;thirdpersoncamera 0.4.1=2;thirdpersoncamera 0.4.2=0.4.2
+201;1.2;vt gearemeraldmagnet v1.0.0 vortex=1.0.0;vt gearemeraldmagnet v1.1.0 vortex=1.1;vt gearemeraldmagnet=1.2
+202;1;soloassist=1
