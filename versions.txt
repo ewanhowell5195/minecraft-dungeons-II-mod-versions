@@ -139,4 +139,4 @@
 200;0.4.2;thirdpersoncamera 0.3.6=1;thirdpersoncamera 0.4.1=2;thirdpersoncamera 0.4.2=0.4.2
 201;1.2;vt gearemeraldmagnet v1.0.0 vortex=1.0.0;vt gearemeraldmagnet v1.1.0 vortex=1.1;vt gearemeraldmagnet=1.2
 202;1;soloassist=1
-203;1;simple build manager v1.0.0=1
+203;1.1;simple build manager v1.0.0=1;simple build manager v1.1.0=1.1
